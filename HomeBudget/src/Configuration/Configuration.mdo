@@ -43,6 +43,9 @@
     <languageCode>ru</languageCode>
   </languages>
   <subsystems>Subsystem.НСИ</subsystems>
+  <subsystems>Subsystem.Бюджет</subsystems>
   <catalogs>Catalog.ИсточникиБюджета</catalogs>
   <catalogs>Catalog.СтатьиРасходов</catalogs>
+  <informationRegisters>InformationRegister.СредстваБюджета</informationRegisters>
+  <informationRegisters>InformationRegister.РезервВыделенныхСредств</informationRegisters>
 </mdclass:Configuration>

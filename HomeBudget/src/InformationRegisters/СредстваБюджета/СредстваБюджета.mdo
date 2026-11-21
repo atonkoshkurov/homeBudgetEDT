@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1899f4ae-cd92-4778-a90e-69ea1ce02d82">
+  <producedTypes>
+    <selectionType typeId="0dcac478-1c19-4cad-a0cd-bbe526c29ac6" valueTypeId="10bb8716-1989-47be-88f5-9f565976e807"/>
+    <listType typeId="0e3d417c-130f-4b32-a523-6923e57d258a" valueTypeId="ffa16356-79b7-496a-86be-2057d4a7cb3b"/>
+    <managerType typeId="eb7eb075-dcd7-4122-9beb-e773aa61c55d" valueTypeId="9618c11c-e48d-4236-ba6f-b6f110c3758b"/>
+    <recordSetType typeId="a0b43390-f49e-4a4b-853c-e586b40de603" valueTypeId="0da4cca8-b84f-4199-8496-e76652ed5943"/>
+    <recordKeyType typeId="9d7436a3-adc3-4d13-8bd5-faaf11e52659" valueTypeId="ec87125c-b8ea-493f-abc7-a3adbacf6870"/>
+    <recordType typeId="d0f06e5f-7b67-446f-a634-ac578f746d2a" valueTypeId="12fe159b-e1bc-4ac2-bdf1-cb2982d56ca9"/>
+    <recordManagerType typeId="3a810ed4-fe78-4525-a514-6c146207b86d" valueTypeId="eb14e6e3-94e5-4bc6-9f6c-b97e10906e81"/>
+  </producedTypes>
+  <name>СредстваБюджета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Средства бюджета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Бюджет источника</value>
+  </recordPresentation>
+  <resources uuid="0bc6c699-9a64-49d0-9e2e-0eca1fd737a6">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="2a3386d4-13b5-4e7e-baa9-592fdb8711e7">
+    <name>Источник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Источник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ИсточникиБюджета</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

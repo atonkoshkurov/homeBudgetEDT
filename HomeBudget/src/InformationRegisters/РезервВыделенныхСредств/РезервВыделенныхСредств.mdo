@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dd0a1ea5-9316-4d50-bbe4-6295f0325afa">
+  <producedTypes>
+    <selectionType typeId="000a8441-616f-4978-9354-036957273885" valueTypeId="02795bd5-2c79-433d-bd52-9c08c0cf4045"/>
+    <listType typeId="f04b2cb7-5688-4fc9-9b91-de06dc97cc51" valueTypeId="e8c20da7-dcbc-4166-9eaf-26165a72791a"/>
+    <managerType typeId="743b0aea-8af0-4305-9854-e0d5a61417d4" valueTypeId="a1923fab-e463-4c26-b02c-1b1ba2740ace"/>
+    <recordSetType typeId="adec461f-7e4c-4238-a864-e097032615c8" valueTypeId="f48ec5a5-69d1-4c85-91e1-3690461d0e62"/>
+    <recordKeyType typeId="7e9063ae-0bf6-4176-a07d-f2aef4998590" valueTypeId="0a72df3c-8ca7-4504-b8f1-c3fecf21aeb4"/>
+    <recordType typeId="a232f34d-9d15-48a8-85d0-27ada0e0073c" valueTypeId="0b6ee3bf-a61b-487f-9534-09677769d85b"/>
+    <recordManagerType typeId="356a5739-965d-4258-9635-901a6c00640f" valueTypeId="6de79a10-8d07-4b4d-b50c-0da522f1ebb0"/>
+  </producedTypes>
+  <name>РезервВыделенныхСредств</name>
+  <synonym>
+    <key>ru</key>
+    <value>Резерв выделенных средств</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Резерв расхода</value>
+  </recordPresentation>
+  <resources uuid="dcf8070f-4fc4-4ca0-817f-4f7e8577f943">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="dc5b6c4d-2f8a-4372-a41c-4a1e38069bab">
+    <name>СтатьяРасхода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статья расхода</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатьиРасходов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
