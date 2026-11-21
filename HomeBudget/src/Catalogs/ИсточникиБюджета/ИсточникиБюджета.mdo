@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03b3f839-424b-4d18-8732-80251b6fcfbd">
+  <producedTypes>
+    <objectType typeId="8b1666e8-9ace-4ad4-aedc-f7df706e447b" valueTypeId="2930e7bc-e994-4e81-b718-0ef9b7341d01"/>
+    <refType typeId="f46b00da-284c-4b52-b427-6738e0aa2f53" valueTypeId="82cb5c53-334d-4e84-982d-1d1f4e96b887"/>
+    <selectionType typeId="e8172d00-4ff1-4276-bc04-4c90944e7fa7" valueTypeId="7219ed30-8010-473d-a829-eaf6cd14d85b"/>
+    <listType typeId="27b112aa-d1c7-4b34-b6fc-4a80cdd52f35" valueTypeId="10b14dd3-6f31-4595-8340-e073eb2a9a88"/>
+    <managerType typeId="cbc58dd6-7a6a-4deb-a556-f2e3de3398bf" valueTypeId="8af4db22-7c4b-4572-b4b5-8ed386aaeb3c"/>
+  </producedTypes>
+  <name>ИсточникиБюджета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источники бюджета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.ИсточникиБюджета.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Источник бюджета</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
