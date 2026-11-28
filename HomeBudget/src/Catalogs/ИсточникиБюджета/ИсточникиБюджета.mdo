@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03b3f839-424b-4d18-8732-80251b6fcfbd">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03b3f839-424b-4d18-8732-80251b6fcfbd">
   <producedTypes>
     <objectType typeId="8b1666e8-9ace-4ad4-aedc-f7df706e447b" valueTypeId="2930e7bc-e994-4e81-b718-0ef9b7341d01"/>
     <refType typeId="f46b00da-284c-4b52-b427-6738e0aa2f53" valueTypeId="82cb5c53-334d-4e84-982d-1d1f4e96b887"/>
@@ -30,4 +30,20 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="cd9387a8-de3b-401c-8728-73ed7509109d">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Catalog>
