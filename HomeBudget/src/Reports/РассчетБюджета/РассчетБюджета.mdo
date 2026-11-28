@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb5f4c92-49ec-4180-a206-213ee3f56e61">
+  <producedTypes>
+    <objectType typeId="dfd15269-f61f-45bf-afac-795aff15df8f" valueTypeId="2d2b4f0b-a439-4496-90e6-0befd1d3077b"/>
+    <managerType typeId="8172e7a7-21ea-4d4a-9eb6-283b730a48d5" valueTypeId="c3b47a23-15cc-49f6-8d4c-47ea34b8661e"/>
+  </producedTypes>
+  <name>РассчетБюджета</name>
+  <synonym>
+    <key>ru</key>
+    <value>Рассчет бюджета</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <templates uuid="75a38572-79d6-4fc9-9cf5-c7fc691f0af2">
+    <name>МакетБюджета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет бюджета</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

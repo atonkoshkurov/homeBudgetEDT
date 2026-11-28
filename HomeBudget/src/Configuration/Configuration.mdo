@@ -46,6 +46,7 @@
   <subsystems>Subsystem.Бюджет</subsystems>
   <catalogs>Catalog.ИсточникиБюджета</catalogs>
   <catalogs>Catalog.СтатьиРасходов</catalogs>
+  <reports>Report.РассчетБюджета</reports>
   <informationRegisters>InformationRegister.СредстваБюджета</informationRegisters>
   <informationRegisters>InformationRegister.РезервВыделенныхСредств</informationRegisters>
 </mdclass:Configuration>
